@@ -4,8 +4,6 @@ Thumbs.db
 *.log
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Node / frontend
@@ -27,7 +25,6 @@ coverage/
 .mvn/wrapper/maven-wrapper.jar
 
 # IDEs
-.vscode/
 .idea/
 *.iml
 *.ipr
@@ -35,3 +32,4 @@ coverage/
 .classpath
 .project
 .settings/
+config.bat
